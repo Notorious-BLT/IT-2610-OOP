@@ -1,0 +1,18 @@
+What was AI used for, and what it was not:
+
+Used for:
+
+    * Creating a UML diagram reference, based on the reference the diagram was made by hand.
+
+    * Explanation of specific code snippets (overrides, method prototyping, throwing/catching exceptions).
+
+    * toString() override
+
+
+Not used for:
+
+    * Writing code (except for toString() @override in `Course.java`).
+
+    * Debugging.
+
+    * Creating the UML diagram itself.
