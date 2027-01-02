@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
+        System.out.println("-- ASSIGNMENT #1 --");
         University university = new University(2);
         Course java = new Course("Programming", 1);
         Course math = new Course("Calculus");
